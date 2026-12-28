@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Blocked by PhishGuard-XAI</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="warning.css">
+</head>
+<body>
+  <main class="card">
+    <div class="icon">⛔</div>
+    <h1>Deceptive site blocked</h1>
+    <p class="sub">PhishGuard-XAI believes this page is trying to steal your information.</p>
+    <div class="url" id="url"></div>
+    <div class="meter"><div class="bar" id="bar"></div></div>
+    <p class="prob">Phishing probability: <b id="prob"></b></p>
+    <h2>Why was it flagged?</h2>
+    <ul id="reasons"></ul>
+    <div class="actions">
+      <button id="back" class="primary">Take me to safety</button>
+      <button id="proceed" class="ghost">I understand the risk, continue</button>
+    </div>
+    <p class="foot">Never enter passwords, card numbers or one-time codes on a site you reached through an unexpected link.</p>
+  </main>
+  <script src="warning.js"></script>
+</body>
+</html>

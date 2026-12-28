@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+data/raw/*
+data/processed/*
+data/fresh/*
+data/scans.db
+models*/
+results/*
+!**/.gitkeep

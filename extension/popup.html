@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><link rel="stylesheet" href="popup.css"></head>
+<body>
+  <header><span class="logo">🛡️</span><div><b>PhishGuard-XAI</b><small>Explainable phishing protection</small></div></header>
+  <section id="empty" class="hidden"><p>No scan yet for this tab. Open a website, or press Scan.</p></section>
+  <section id="result" class="hidden">
+    <div id="banner" class="banner"><div id="state">SAFE</div><div id="prob" class="prob"></div></div>
+    <div class="url" id="url"></div>
+    <div class="meter"><div id="bar"></div></div>
+    <h3>Why</h3>
+    <ul id="why"></ul>
+    <div class="meta" id="meta"></div>
+  </section>
+  <section id="error" class="hidden err"></section>
+  <footer>
+    <button id="scan">Scan this tab</button>
+    <button id="deep" class="ghost">Deep scan (page content)</button>
+    <a href="options.html" target="_blank">Settings</a>
+  </footer>
+  <script src="popup.js"></script>
+</body>
+</html>

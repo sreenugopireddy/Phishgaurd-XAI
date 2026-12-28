@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "PhishGuard-XAI",
+  "version": "0.1.0",
+  "description": "Real-time phishing website detection with explanations, powered by your local PhishGuard-XAI API.",
+  "permissions": ["tabs", "storage", "webNavigation", "scripting"],
+  "host_permissions": ["http://*/*", "https://*/*"],
+  "background": { "service_worker": "background.js" },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "PhishGuard-XAI",
+    "default_icon": { "16": "icons/icon16.png", "48": "icons/icon48.png", "128": "icons/icon128.png" }
+  },
+  "options_page": "options.html",
+  "icons": { "16": "icons/icon16.png", "48": "icons/icon48.png", "128": "icons/icon128.png" },
+  "web_accessible_resources": [
+    { "resources": ["warning.html", "warning.js", "warning.css"], "matches": ["<all_urls>"] }
+  ]
+}
